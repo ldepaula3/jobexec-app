@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_forest_input_roles",
+  "source_file": "jobexec_forest_train.sas",
+  "source_blob_sha": "5b52be381dd7de4a6a6dbc5d8446d6d4857e80ee",
+  "source_commit": "32eaeccead801372ec49a7bd4e56ae47dcf2835d",
+  "notes": "jobexec_forest_train.sas defines dm_interval_input/dm_binary_input/dm_nominal_input/dm_class_input role macros (byte-identical here, including the 'name'n literal syntax) and feeds them straight into a CAS-only proc forest run. proc forest is a CAS action with no base-SAS equivalent, so this bundle keeps the role macros verbatim and calls them from PROC MEANS (interval inputs by binary input) and PROC FREQ (nominal input by BAD target) instead -- the same variable list and roles the forest model would have consumed, run through base-SAS descriptive statistics. Same 12-row HMEQ-shaped sample as t001."
+}
