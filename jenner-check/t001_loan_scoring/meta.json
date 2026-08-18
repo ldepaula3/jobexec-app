@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_loan_scoring",
+  "source_file": "jobexec.sas",
+  "source_blob_sha": "080678e385b0b472214ae5606770a56065eea8a1",
+  "source_commit": "32eaeccead801372ec49a7bd4e56ae47dcf2835d",
+  "notes": "jobexec.sas builds a one-row applicant record via PROC SQL insert, scores it against a Viya-trained ASTORE, labels the outcome, PROC PRINTs it, and draws six PROC SGPLOT histograms/bar charts comparing the applicant to the historical HMEQ book. Adapted for Jenner: dropped the cas/caslib session bootstrap and replaced the proc astore score step (needs a Viya forest_astore this repo trains separately) with a plain data-step decision rule over the same columns; the PROC SQL insert, outcome-labeling DATA step, PROC PRINT, and all six PROC SGPLOT calls (titles, REFLINE values, nbins) are unchanged from upstream. Sample HMEQ-shaped historical data (12 rows) stands in for the public.hmeq CAS table."
+}

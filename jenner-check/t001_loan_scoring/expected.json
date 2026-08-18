@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T02:42:00Z",
+  "_captured_run_id": "r_5c6d80cd6f294ee9820b616f2a772160",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote hmeq (12 rows, 7 columns).",
+    "NOTE: Table inserted_data created with 6 columns.",
+    "NOTE: 1 row(s) inserted into inserted_data.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 1 variables",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
